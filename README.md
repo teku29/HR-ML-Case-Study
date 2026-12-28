@@ -1,2 +1,4 @@
-# HR-ML-Case-Study
- Machine learning case study on a Human Resources dataset using Python.
+# HR Analytics: Machine Learning Case Study
+Machine learning assignment on a Human Resources dataset, completed as part of my data science course.
+
+**Tools:** Python, Google Colab
