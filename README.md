@@ -3,4 +3,4 @@ Machine learning assignment on a Human Resources dataset, completed as part of m
 
 **Tools:** Python, Google Colab
 
-[GenAI_Capstone_project.ipynb](https://github.com/user-attachments/files/37051962/GenAI_Capstone_project.ipynb)
+[HR_Case_Study.ipynb](https://github.com/user-attachments/files/37052071/HR_Case_Study.ipynb)
